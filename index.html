@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="icon" href="./img/favicon-32x32.png" type="image/png">
+
+    <title>FAQ accordion</title>
+</head>
+
+<body>
+    <main>
+        <div class="content">
+            <div class="title">
+                <img src="./img/icon-star.svg" alt="">
+                <h1>FAQs</h1>
+            </div>
+            <div class="perguntas">
+                <dl>
+                    <div>
+                        <dt>
+                            <button aria-controls="question1" aria-expanded="true">What is Frontend Mentor, and how will it help me?
+                                <img class="icons" src="./img/icon-minus.svg" alt="plus-icon">
+                            </button>
+                        </dt>
+                        <dd id="question1" class="active">Frontend Mentor affers realistic coding challenges to help developers, improve their frontend coding skills with projects in HTML, CSS, and JavaScript. It's suitable for all levels and ideal for portifolio building.</dd>
+                    </div>
+                    <div>
+                        <dt>
+                            <button aria-controls="question2" aria-expanded="false">Is Frontend Mentor free?
+                                <img class="icons" src="./img/icon-plus.svg" alt="plus-icon">
+                            </button>
+                        </dt>
+                        <dd id="question2">Yes, it's free.</dd>
+                    </div>
+                    <div>
+                        <dt>
+                            <button aria-controls="question3" aria-expanded="false">Can i use Frontend Mentor projects in my portfolio?
+                                <img class="icons" src="./img/icon-plus.svg" alt="plus-icon">
+                            </button>
+                        </dt>
+                        <dd id="question3">Yes.</dd>
+                    </div>
+                    <div>
+                        <dt>
+                            <button aria-controls="question4" aria-expanded="false">How can i get help if i'm stuck on a challenge?
+                                <img class="icons" src="./img/icon-plus.svg" alt="plus-icon">
+                            </button>
+                        </dt>
+                        <dd id="question4">Help page on the website.</dd>
+                    </div>
+                </dl>
+            </div>
+        </div>
+    </main>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
